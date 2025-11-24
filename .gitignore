@@ -1,0 +1,79 @@
+# HomeMatch .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# Database files
+*.sqlite3
+*.db
+*.sqlite
+HomeMatch/data/db/
+HomeMatch/data/db/*
+
+# Generated files
+HomeMatch/data/listings.json
+HomeMatch/data/results.txt
+
+# Logs
+*.log
+logs/
+log/
+HomeMatch/logs/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+notebooks/.ipynb_checkpoints/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+.project
+.pydevproject
+
+# Chromadb
+**/chromadb/
+**/.chroma/
+
+# Sentence transformer models
+**/*.bin
+**/*.pickle
+**/*.pt
+
+# Generated embeddings
+embeddings-*.csv
+
+# Other
+.coverage
+htmlcov/
+.pytest_cache/

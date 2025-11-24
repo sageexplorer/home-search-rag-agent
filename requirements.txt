@@ -1,0 +1,30 @@
+# HomeMatch Requirements
+
+# Core dependencies
+langchain>=0.0.267
+langchain-core>=0.1.0  # For chains, prompts, etc.
+langchain-openai>=0.0.1  # For OpenAI integration
+langchain-community>=0.0.1  # For chains, LLMs, etc.
+openai>=0.27.0
+pydantic>=1.10.8
+tiktoken>=0.4.0
+
+# Vector database
+chromadb>=0.4.6
+
+# Embedding models
+sentence-transformers>=2.2.2
+transformers>=4.30.2
+
+# Data processing
+numpy>=1.24.3
+pandas>=2.0.2
+
+# Testing
+pytest>=7.3.1
+
+# Jupyter support (optional, for development)
+jupyter>=1.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
